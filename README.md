@@ -40,7 +40,7 @@ Rivals can be easy, fast or fierce, and graphics can be high, medium or low. Set
 
 ## Run locally
 
-The game is one HTML file with no build step. Serve the folder and open it in a browser:
+The game is one HTML file and a folder of assets, with no build step. Serve the folder and open it in a browser:
 
 ```sh
 git clone https://github.com/TinyTrex02/lightwall.git
@@ -55,10 +55,14 @@ Then go to http://localhost:8000. You need a browser with WebGL 2, and you need 
 | File | Purpose |
 | --- | --- |
 | `index.html` | The whole game: 3D world, bikes, rules, rivals, sound and menus |
+| `assets/` | Packed materials, skies and the bike and rider model (about 7 MB) |
+| `tools/sculpt.py` | Blender script that sculpts the bike and rider from `bike.json.gz` |
+| `tools/pack.py` | Packs the original materials and skies into `assets/` |
 | `docs/` | Pictures for this page |
 
 ## Credits
 
 - [Three.js](https://threejs.org/) for 3D rendering
+- [Poly Haven](https://polyhaven.com/) for the scanned materials and skies, all CC0: [Clean Asphalt](https://polyhaven.com/a/clean_asphalt), [Granite Tile 04](https://polyhaven.com/a/granite_tile_04), [Concrete Wall 008](https://polyhaven.com/a/concrete_wall_008), [Marble Cliff 01](https://polyhaven.com/a/marble_cliff_01), [Fabric Leather 02](https://polyhaven.com/a/fabric_leather_02), [Belfast Sunset](https://polyhaven.com/a/belfast_sunset_puresky) and [Qwantani Dusk 2](https://polyhaven.com/a/qwantani_dusk_2_puresky)
 - [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) from Google Fonts
 - The arena's look is inspired by *Tron: Legacy*. The bikes, arena and music are original, and this project is not connected to the film or its owners.
