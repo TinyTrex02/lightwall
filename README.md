@@ -1,8 +1,8 @@
-# Monsoon Run
+# Lightwall
 
 A 3D bike game for the browser. Eight riders fight across a black glass arena on three levels, firing short walls of light behind their bikes. Make a rival hit yours and be the last one riding. There is also a three-lap race along a rain-soaked coast road.
 
-**Play it here: [tinytrex02.github.io/monsoon-run](https://tinytrex02.github.io/monsoon-run/)** (best on a computer, with touch buttons on phones, nothing to install)
+**Play it here: [tinytrex02.github.io/lightwall](https://tinytrex02.github.io/lightwall/)** (best on a computer, with touch buttons on phones, nothing to install)
 
 ![An amber rider chases a rival across the glass arena, both leaving glowing walls of light](docs/screenshot.jpg)
 
@@ -43,8 +43,8 @@ Rivals can be easy, fast or fierce, and graphics can be high, medium or low. Set
 The game is one HTML file with no build step. Serve the folder and open it in a browser:
 
 ```sh
-git clone https://github.com/TinyTrex02/monsoon-run.git
-cd monsoon-run
+git clone https://github.com/TinyTrex02/lightwall.git
+cd lightwall
 python3 -m http.server 8000
 ```
 
