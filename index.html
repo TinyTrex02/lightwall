@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Lightwall</title>
-<meta name="claude:search" content="Lightwall is a 3D motorbike game with two events. In Glass Arena, eight riders fire short-lived walls of light behind their bikes across three levels: a raised deck, a wide black glass floor and an amber-lit hall underground, and the last one standing wins the round. In Coast race, eight riders run three laps of a rain-soaked sea road at dusk. Keyboard, gamepad or touch. Also known as: light trail battle, bike racer, superbike game, night racing game.">
+<title>Tron Legacy</title>
+<meta name="claude:search" content="Tron Legacy is an unofficial fan-made 3D motorbike game with two events. In Glass Arena, eight riders fire short-lived walls of light behind their bikes across three levels: a raised deck, a wide black glass floor and an amber-lit hall underground, and the last one standing wins the round. In Coast race, eight riders run three laps of a rain-soaked sea road at dusk. Keyboard, gamepad or touch. Also known as: light trail battle, bike racer, superbike game, night racing game.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;1,600;1,800&display=swap">
 <style>
@@ -63,6 +63,7 @@ tr.me{color:var(--gold)}
 #wall i{display:block;height:8px;margin-top:6px;background:var(--hot);transform-origin:0 0}#wall.ready i{background:#fff}
 .touch #wall{display:none}#touch #tw{right:106px;bottom:112px;border-color:var(--hot)}#tw.ready{background:#ff9d1e99}
 @media(max-width:900px){#wall{bottom:190px}}
+#fan{font-size:16px;opacity:.75}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 </head>
@@ -79,8 +80,9 @@ tr.me{color:var(--gold)}
 </div>
 <div id="touch"><button id="tl" aria-label="Lean left">Left</button><button id="tr" aria-label="Lean right">Right</button><button id="ts">Slide</button><button id="tb">Boost</button><button id="th">Hop</button><button id="tw">Wall</button></div>
 <section class="screen" id="menu" hidden>
-  <h1>Lightwall</h1>
+  <h1>Tron Legacy</h1>
   <p id="blurb"></p>
+  <p id="fan">Unofficial fan game. Not connected to Disney.</p>
   <div class="row"><div class="set" id="mode"><span>Event</span></div></div>
   <div class="row">
     <div class="set sw" id="paint"><span>Light</span></div>
@@ -401,7 +403,7 @@ const crowd=[];
     for(let s=-70;s<70;s+=10)st.push(roadM(s+5,k*(12.5+r*1.5),.2+r*.95,V(1.5,1,10)))}
   const m=inst(um,std(0xffffff,.45,0,{side:THREE.DoubleSide,vertexColors:true}),L),c=new THREE.Color;Cs.forEach((h,i)=>m.setColorAt(i,c.set(h)));
   inst(new THREE.BoxGeometry(1,1,1),std(0x39333f,.8),st);
-  const cv=document.createElement('canvas');cv.width=1024;cv.height=128;const x=cv.getContext('2d');x.fillStyle='#ff5a3c';x.fillRect(0,0,1024,128);x.fillStyle='#050d12';x.font='italic 800 112px "Barlow Condensed",Arial Narrow,sans-serif';x.textAlign='center';x.fillText('LIGHTWALL',512,100);
+  const cv=document.createElement('canvas');cv.width=1024;cv.height=128;const x=cv.getContext('2d');x.fillStyle='#ff5a3c';x.fillRect(0,0,1024,128);x.fillStyle='#050d12';x.font='italic 800 112px "Barlow Condensed",Arial Narrow,sans-serif';x.textAlign='center';x.fillText('TRON LEGACY',512,100);
   const t=new THREE.CanvasTexture(cv);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;
   const g=new THREE.Group();g.applyMatrix4(roadM(6,0,0));const dk=std(0x2b2632,.4,.8);
   for(const k of[-1,1]){for(const z of[-.6,.6])g.add(new THREE.Mesh(new THREE.BoxGeometry(.3,9.5,.3).translate(k*10,4.2,z),dk))}
